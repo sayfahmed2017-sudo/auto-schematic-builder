@@ -1,15 +1,26 @@
-# AutoBuilder Mod (Minecraft 1.21.1)
+# Corz Lite — Minecraft 1.21.11
 
-Fabric Client Mod for Minecraft supporting `.litematic` schematics, interactive 3D preview, and automated dependency placement order.
+An original starter client-style Fabric mod. It is **not** the official Corz Client and does not contain Corz's proprietary code or assets.
 
-## Building the `.jar` via GitHub Actions
-1. Push this repository to GitHub.
-2. Go to the **Actions** tab on your GitHub repository.
-3. Once the build workflow finishes, download the generated `.jar` file directly from the **Artifacts** section!
+## Included in this starter
+- `/corz` opens a simple ClickGUI.
+- GUI switches for FPS display, coordinates and sprint-assist state.
+- `/corz fps true|false` and `/corz coords true|false`.
 
-## Building Locally
-Run the following command in your terminal:
-```bash
-./gradlew build
-```
-The compiled mod JAR will be output to `build/libs/autobuilder-1.0.0.jar`.
+## Important status
+This is a starter project, **not a finished full-featured client**. The FPS/coordinates HUD rendering and actual sprint automation still need implementation and testing. Do not upload it to Modrinth as a finished release yet.
+
+## Build a JAR on Windows
+You need Java 21 and Gradle installed, plus an internet connection for Gradle to download Fabric/Minecraft dependencies.
+
+1. Open this folder in a terminal.
+2. Run `gradle build`.
+3. The remapped mod JAR should appear in `build/libs/` (choose the JAR without `-dev` in its name).
+
+If `gradle` is not recognized, install Gradle or open the project in IntelliJ IDEA and use its Gradle integration.
+
+## Install for testing
+Use Minecraft Java Edition 1.21.11 with Fabric Loader and Fabric API. Put the built JAR in `%appdata%\\.minecraft\\mods`.
+
+## Toolchain
+Minecraft 1.21.11, Java 21, Fabric Loader 0.18.1, Fabric API 0.141.1+1.21.11, Fabric Loom 1.14.10.

@@ -1,22 +1,18 @@
 {
   "schemaVersion": 1,
-  "id": "autobuilder",
+  "id": "corz_lite",
   "version": "${version}",
-  "name": "AutoBuilder",
-  "description": "Schematic AutoBuilder client module for Minecraft 1.21.1",
-  "authors": ["Danyal"],
-  "contact": {},
-  "license": "MIT",
-  "icon": "assets/autobuilder/icon.png",
+  "name": "Corz Lite",
+  "description": "An original lightweight client-style utility mod for Minecraft 1.21.11.",
+  "authors": ["CorzLite"],
   "environment": "client",
   "entrypoints": {
-    "client": [
-      "net.autobuilder.AutoBuilderMod"
-    ]
+    "client": ["dev.corzlite.CorzLiteClient"]
   },
   "depends": {
-    "fabricloader": ">=0.16.0",
-    "minecraft": "~1.21.1",
-    "java": ">=21"
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
   }
 }
