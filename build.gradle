@@ -1,6 +1,5 @@
 plugins {
-    id 'net.fabricmc.fabric-loom-remap' version '1.14.10'
-    id 'maven-publish'
+    id 'net.fabricmc.fabric-loom-remap' version '1.14-SNAPSHOT'
 }
 
 version = project.mod_version
@@ -23,19 +22,18 @@ dependencies {
 }
 
 processResources {
-    inputs.property "version", project.version
-    filesMatching("fabric.mod.json") {
-        expand "version": project.version
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand 'version': project.version
     }
-}
-
-java {
-    toolchain {
-        languageVersion = JavaLanguageVersion.of(21)
-    }
-    withSourcesJar()
 }
 
 tasks.withType(JavaCompile).configureEach {
     options.release = 21
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+    withSourcesJar()
 }

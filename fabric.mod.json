@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "auto_schematic_builder",
+  "version": "${version}",
+  "name": "Auto Schematic Builder",
+  "description": "Builds Sponge .schem structures from blocks in your hotbar.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["local.autoschematic.AutoSchematicBuilder"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
